@@ -12,12 +12,12 @@ def main(ids: list[int]):
     for id in ids:
         count_dict[id] = count_dict.get(id, 0) + 1
 
-    # output top 3 in the format [(freq, id), (freq, id), (freq, id)]
-    top_three = sorted(
+    # output bottom 3 in the format [(freq, id), (freq, id), (freq, id)]
+    bottom_three = sorted(
         [(row[1], row[0]) for row in list(count_dict.items())],
     )[:3]
 
-    checksum = prod(id for freq, id in top_three)
+    checksum = prod(id for freq, id in bottom_three)
     
     print(checksum)
 

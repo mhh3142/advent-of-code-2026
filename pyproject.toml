@@ -1,3 +1,7 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
 [project]
 name = "advent-of-code-2026"
 version = "0.1.0"
@@ -5,3 +9,6 @@ description = "Advent of Code 2026 solutions."
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = []
+
+[tool.setuptools]
+py-modules = ["load_input"]
